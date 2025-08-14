@@ -1,0 +1,12 @@
+{
+  "LinearRegression": {
+    "model": "LinearRegression",
+    "MAE": 110.91007042217296,
+    "R2": -3.837448179763106
+  },
+  "RandomForestRegressor": {
+    "model": "RandomForestRegressor",
+    "MAE": 28.103165639880952,
+    "R2": -1.5446236753622813
+  }
+}
